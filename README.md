@@ -1,0 +1,2 @@
+# Taklifnoma
+Shaxnoza opa
